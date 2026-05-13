@@ -1,0 +1,12 @@
+openai>=1.30.0
+python-docx
+openpyxl
+playwright
+pyyaml
+requests
+psutil
+pyperclip
+fastapi
+uvicorn
+pytesseract
+Pillow

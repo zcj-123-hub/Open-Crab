@@ -1,0 +1,55 @@
+##llm:
+##  provider: "deepseek"                # 仅标识用，不影响实际调用
+##  api_key: "sk-29ad060afc484f73adc267bad53c6f29"     # 👈 替换成你的 DeepSeek API Key
+##  model: "deepseek-chat"              # DeepSeek 聊天模型
+##  base_url: "https://api.deepseek.com"  # DeepSeek 官方地址
+##agent:
+##  max_steps: 10
+##  high_risk_actions:
+##    - delete_file
+##    - organize_folder
+##    - write_word_doc
+#llm:
+#  provider: "deepseek"                   # 你的大模型提供商
+#  api_key: "sk-29ad060afc484f73adc267bad53c6f29"
+#  model: "deepseek-chat"
+#  base_url: "https://api.deepseek.com"
+#agent:
+#  max_steps: 10
+#  high_risk_actions:
+#    - delete_file
+#    - organize_folder
+#    - write_word_doc
+#    - move_files_to_folder
+#    - move_file
+#    - run_shell
+#    - send_email
+#email:
+#  host: "smtp.163.com"                 # 网易163邮箱 SMTP 服务器
+#  port: 465                            # SSL 端口
+#  user: "18750241896@163.com"          # 发件邮箱地址
+#  password: "NGtCM37h78Z5xNfT"         # SMTP 授权码
+#  use_tls: true                        # 使用 SSL/TLS 加密
+llm:
+  provider: "deepseek"
+  api_key: "sk-29ad060afc484f73adc267bad53c6f29"        # 替换为你的 API Key
+  model: "deepseek-chat"
+  base_url: "https://api.deepseek.com"
+agent:
+  max_steps: 100000                           # 提高步数
+  high_risk_actions:
+    - delete_file
+    - organize_folder
+    - write_word_doc
+    - move_files_to_folder
+    - move_file
+    - run_shell
+    - send_email
+    - edit_word_doc
+    - write_excel_from_json               # Excel 写入也需确认
+email:
+  host: "smtp.163.com"
+  port: 465
+  user: "18750241896@163.com"
+  password: "NGtCM37h78Z5xNfT"
+  use_tls: true
