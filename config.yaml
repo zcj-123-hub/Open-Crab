@@ -11,7 +11,7 @@
 ##    - write_word_doc
 #llm:
 #  provider: "deepseek"                   # 你的大模型提供商
-#  api_key: "sk-29ad060afc484f73adc267bad53c6f29"
+#  api_key: ""
 #  model: "deepseek-chat"
 #  base_url: "https://api.deepseek.com"
 #agent:
